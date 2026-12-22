@@ -40,6 +40,6 @@ This project focuses on forecasting Google's closing stock prices using **Facebo
 
 ## How to Run
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/Time-Series-with-Facebook-Prophet.git
+git clone [https://github.com/](https://github.com/)<novruz123>/Time-Series-with-Facebook-Prophet.git
 cd Time-Series-with-Facebook-Prophet
 pip install pandas matplotlib statsmodels prophet optuna scikit-learn
